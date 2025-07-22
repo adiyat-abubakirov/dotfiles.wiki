@@ -1,0 +1,1 @@
+**For more screenshots, see [Screenshots](https://github.com/bearbaka/dotfiles/wiki/Screenshots).**
