@@ -1,1 +1,1 @@
-**For more screenshots, see [Screenshots](https://github.com/bearbaka/dotfiles/wiki/Screenshots).**
+**For more screenshots, see [Screenshots](https://github.com/adiyat-a/dotfiles/wiki/Screenshots).**
